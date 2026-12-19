@@ -501,6 +501,16 @@ export const GALLERY_ITEMS = [
       "/assets/slides/Diwali_3.jpeg"
     ],
     description: "Our Pre-Diwali Celebrations filled the campus with joy, cultural vibrancy, and enthusiastic participation from students and faculty."
+  },
+  {
+    id: 12,
+    title: "Final Year MBBS Student's Powerful Motivation for NEET Aspirants",
+    category: "Events",
+    images:[
+      "/assets/slides/motivation2_1.jpeg",
+      "/assets/slides/motivation2_2.jpeg"
+    ],
+    description: "Our Pre-Diwali Celebrations filled the campus with joy, cultural vibrancy, and enthusiastic participation from students and faculty."
   }
 ];
 
