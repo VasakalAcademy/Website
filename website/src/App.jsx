@@ -23,6 +23,7 @@ import { AIBot } from "./components/AIBot";
 import { PopupNotifications } from "./components/PopupNotifications";
 import { NotificationCenter } from "./components/NotificationCenter";
 import { DiwaliCelebration } from "./components/DiwaliCelebration";
+import { WinterChristmas } from "./components/WinterChristmas";
 import "./App.css";
 
 function App() {
@@ -59,6 +60,7 @@ function App() {
             <NotificationCenter />
             <MobileBottomCTA />
             {!loading && <DiwaliCelebration />}
+            {!loading && <WinterChristmas />}
           </div>
         </NotificationProvider>
       </UserProvider>

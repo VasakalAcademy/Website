@@ -412,10 +412,7 @@ export const AIBot = () => {
                 {/* Antenna pole */}
                 <line x1="21" y1="5" x2="21" y2="11" stroke="#93C5FD" strokeWidth="1.8" strokeLinecap="round"/>
                 {/* Antenna orb with glow */}
-                <circle cx="21" cy="4" r="2.8" fill="#60A5FA">
-                  <animate attributeName="r" values="2.8;3.4;2.8" dur="1.8s" repeatCount="indefinite"/>
-                  <animate attributeName="opacity" values="1;0.7;1" dur="1.8s" repeatCount="indefinite"/>
-                </circle>
+                <circle cx="21" cy="4" r="2.8" fill="#60A5FA" className="aibot-antenna-orb" />
                 <circle cx="21" cy="4" r="1.4" fill="white" opacity="0.85"/>
 
                 {/* Robot head */}
@@ -432,12 +429,8 @@ export const AIBot = () => {
                 <rect x="23" y="16" width="9" height="9" rx="3" fill="#1E3A8A"/>
 
                 {/* Eye pupils (glowing cyan) */}
-                <ellipse cx="14.5" cy="20.5" rx="3" ry="3" fill="#38BDF8">
-                  <animate attributeName="ry" values="3;3;3;0.4;3;3;3;3;0.4;3" dur="5s" repeatCount="indefinite"/>
-                </ellipse>
-                <ellipse cx="27.5" cy="20.5" rx="3" ry="3" fill="#38BDF8">
-                  <animate attributeName="ry" values="3;3;3;0.4;3;3;3;3;0.4;3" dur="5s" repeatCount="indefinite"/>
-                </ellipse>
+                <ellipse cx="14.5" cy="20.5" rx="3" ry="3" fill="#38BDF8" className="aibot-eye-pupil" />
+                <ellipse cx="27.5" cy="20.5" rx="3" ry="3" fill="#38BDF8" className="aibot-eye-pupil" />
 
                 {/* Pupil shine dots */}
                 <circle cx="16" cy="19" r="1" fill="white" opacity="0.9"/>
@@ -455,9 +448,7 @@ export const AIBot = () => {
                 <rect x="24" y="29.5" width="3.5" height="3" rx="1" fill="#7DD3FC"/>
 
                 {/* Tiny star sparkle top-right corner */}
-                <path d="M37 10 L37.6 11.8 L39.5 12 L37.6 12.2 L37 14 L36.4 12.2 L34.5 12 L36.4 11.8 Z" fill="#FDE68A" opacity="0.9">
-                  <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.2s" repeatCount="indefinite"/>
-                </path>
+                <path d="M37 10 L37.6 11.8 L39.5 12 L37.6 12.2 L37 14 L36.4 12.2 L34.5 12 L36.4 11.8 Z" fill="#FDE68A" opacity="0.9" className="aibot-sparkle" />
               </svg>
             </div>
           )}

@@ -158,3 +158,57 @@ h1, h2, h3, h4, h5, h6 {
     linear-gradient(to bottom, rgba(220, 232, 255, 0.04) 1px, transparent 1px);
 }
 
+/* AI Bot SVG CSS animations (replaces SMIL <animate> for DevTools Animations support & GPU performance) */
+@keyframes aibot-antenna-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.7;
+  }
+}
+
+@keyframes aibot-eye-blink {
+  0%, 28%, 35%, 78%, 85%, 100% {
+    transform: scaleY(1);
+  }
+  31.5%, 81.5% {
+    transform: scaleY(0.13);
+  }
+}
+
+@keyframes aibot-sparkle-twinkle {
+  0%, 100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.aibot-antenna-orb {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: aibot-antenna-pulse 1.8s ease-in-out infinite;
+}
+
+.aibot-eye-pupil {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: aibot-eye-blink 5s ease-in-out infinite;
+}
+
+.aibot-sparkle {
+  animation: aibot-sparkle-twinkle 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aibot-antenna-orb,
+  .aibot-eye-pupil,
+  .aibot-sparkle {
+    animation: none;
+  }
+}
+
