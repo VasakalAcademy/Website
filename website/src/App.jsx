@@ -24,6 +24,7 @@ import { PopupNotifications } from "./components/PopupNotifications";
 import { NotificationCenter } from "./components/NotificationCenter";
 import { DiwaliCelebration } from "./components/DiwaliCelebration";
 import { WinterChristmas } from "./components/WinterChristmas";
+import { NewYearCelebration } from "./components/NewYearCelebration";
 import "./App.css";
 
 function App() {
@@ -61,6 +62,7 @@ function App() {
             <MobileBottomCTA />
             {!loading && <DiwaliCelebration />}
             {!loading && <WinterChristmas />}
+            {!loading && <NewYearCelebration />}
           </div>
         </NotificationProvider>
       </UserProvider>
